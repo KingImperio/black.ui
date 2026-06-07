@@ -13,9 +13,14 @@
 ## Downloaded Files
 
 ### Successfully Downloaded
-| File | Source | Description |
-|------|--------|-------------|
-| `robot-idle-1.json` | LottieFiles (assets2.lottiefiles.com) | Robot celebration animation with confetti |
+| File | Source | Description | License |
+|------|--------|-------------|---------|
+| `robot-idle-1.json` | LottieFiles (assets2.lottiefiles.com) | Robot celebration animation with confetti | Lottie Simple License |
+| `github-favorite-icon.json` | GitHub (spemer/lottie-animations-json) | Favorite/star icon animation | MIT |
+| `github-pagination-indicator.json` | GitHub (spemer/lottie-animations-json) | Pagination indicator animation | MIT |
+| `lordicon-example.json` | Lordicon CDN | Cup/prize outline animation | Free with attribution |
+| `lordicon-heart.json` | Lordicon CDN | Lock/unlock animation | Free with attribution |
+| `useanim-*.json` (42 files) | useAnimations (unpkg CDN) | Various UI animations (check, error, loading, etc.) | MIT |
 
 ## Animations Requiring Manual Download
 
@@ -114,18 +119,63 @@
 - Some animations may have specific license terms - check individual pages
 - For MIT-licensed animations, search specifically for "MIT" or check creator profiles
 
+## Lordicon Integration (Added 2026-06-07)
+
+### Status
+- **CDN Access**: Direct download possible from `cdn.lordicon.com/[id].json`
+- **Free Tier**: 9,000+ icons available with attribution
+- **Automated Download**: ✅ Works for known icon IDs
+- **Manual Download**: Required for discovering new icon IDs
+
+### How to Use Lordicon
+1. Visit https://lordicon.com/icons
+2. Browse or search for icons
+3. Click on an icon to view its details
+4. Note the icon ID from the URL (e.g., `/icons/wired/gradient/461-robot`)
+5. Download directly from CDN: `https://cdn.lordicon.com/[id].json`
+
+### Downloaded Files
+- `lordicon-example.json` - Cup/prize outline animation
+- `lordicon-heart.json` - Lock/unlock animation
+
+### License Note
+Lordicon free tier requires attribution:
+```html
+Icons by Lordicon (https://lordicon.com)
+```
+
 ## Status Summary
-| Search Term | Free Count | Downloaded | Manual Required |
-|-------------|------------|------------|-----------------|
-| AI assistant | 43 | 0 | Yes |
-| robot idle | 43 | 1 | Yes |
-| thinking | 168 | 0 | Yes |
-| loading brain | 333 | 0 | Yes |
-| character wave | 76 | 0 | Yes |
-| assistant alert | Blocked | 0 | Yes |
-| success check | Blocked | 0 | Yes |
-| error state | 8 | 0 | Yes |
-| **Total** | **671+** | **1** | **Yes** |
+
+### Download Results by Source
+| Source | Attempted | Downloaded | Failed | License |
+|--------|-----------|------------|--------|---------|
+| **LottieFiles** | 10+ animations | 1 | 9+ (403 errors) | Lottie Simple License |
+| **GitHub** | 3 repositories | 2 | 1 (404 errors) | MIT |
+| **Lordicon** | 3 CDN URLs | 2 | 1 (404 errors) | Free with attribution |
+| **useAnimations** | 42 animations | 42 | 0 | MIT |
+| **IconKing** | Website | 0 | Site requires auth | Check individual |
+| **Creattie** | Website | 0 | Site requires auth | Check individual |
+| **Total** | **60+** | **47** | **13+** | Various |
+
+### Files by Category
+| Category | Files | Sources |
+|----------|-------|---------|
+| **UI Primitives** | 42 | useAnimations (check, error, loading, etc.) |
+| **Icons** | 4 | GitHub, Lordicon |
+| **Robot/Character** | 1 | LottieFiles |
+
+### Animation Types Available
+- ✅ **Check/Success**: `useanim-check.json`, `github-favorite-icon.json`
+- ✅ **Error**: `useanim-error.json`
+- ✅ **Loading/Thinking**: `useanim-loading.json`, `useanim-loading2.json`, `useanim-loading3.json`
+- ✅ **UI Elements**: arrows, menu, search, notifications, etc.
+- ✅ **Interactive**: Lordicon icons with hover/click triggers
+
+### Remaining Manual Downloads Needed
+- Robot/character animations (AI assistant, waving, idle)
+- Thinking/brain animations
+- Success/error state animations
+- Character wave animations
 
 ---
 *Last updated: 2026-06-07*
