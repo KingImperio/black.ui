@@ -1,0 +1,11 @@
+/* SOURCE: React Bits
+ * COMPONENT: Radar
+ * ORIGIN: https://reactbits.dev/backgrounds/radar
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.radar-container {
+  width: 100%;
+  height: 100%;
+}

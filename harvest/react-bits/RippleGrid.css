@@ -1,0 +1,13 @@
+/* SOURCE: React Bits
+ * COMPONENT: RippleGrid
+ * ORIGIN: https://reactbits.dev/backgrounds/ripple-grid
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.ripple-grid-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}

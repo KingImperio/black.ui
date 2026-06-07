@@ -1,0 +1,13 @@
+/* SOURCE: React Bits
+ * COMPONENT: MetallicPaint
+ * ORIGIN: https://reactbits.dev/animations/metallic-paint
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.paint-container {
+  display: block;
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+}

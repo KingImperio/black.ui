@@ -1,0 +1,12 @@
+/* SOURCE: React Bits
+ * COMPONENT: Ribbons
+ * ORIGIN: https://reactbits.dev/animations/ribbons
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.ribbons-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}

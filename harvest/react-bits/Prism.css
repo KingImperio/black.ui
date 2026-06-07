@@ -1,0 +1,12 @@
+/* SOURCE: React Bits
+ * COMPONENT: Prism
+ * ORIGIN: https://reactbits.dev/backgrounds/prism
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.prism-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}

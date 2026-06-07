@@ -1,0 +1,15 @@
+/* SOURCE: React Bits
+ * COMPONENT: Noise
+ * ORIGIN: https://reactbits.dev/animations/noise
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.noise-overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+}

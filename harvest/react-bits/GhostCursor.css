@@ -1,0 +1,19 @@
+/* SOURCE: React Bits
+ * COMPONENT: GhostCursor
+ * ORIGIN: https://reactbits.dev/animations/ghost-cursor
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.ghost-cursor {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.ghost-cursor > canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+}

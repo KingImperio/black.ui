@@ -1,0 +1,12 @@
+/* SOURCE: React Bits
+ * COMPONENT: Particles
+ * ORIGIN: https://reactbits.dev/backgrounds/particles
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.particles-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}

@@ -1,0 +1,17 @@
+/* SOURCE: React Bits
+ * COMPONENT: PixelTrail
+ * ORIGIN: https://reactbits.dev/animations/pixel-trail
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.goo-filter-container {
+  position: absolute;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.pixel-canvas {
+  position: absolute;
+  z-index: 1;
+}

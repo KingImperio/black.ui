@@ -1,0 +1,13 @@
+/* SOURCE: React Bits
+ * COMPONENT: PrismaticBurst
+ * ORIGIN: https://reactbits.dev/backgrounds/prismatic-burst
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.prismatic-burst-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}

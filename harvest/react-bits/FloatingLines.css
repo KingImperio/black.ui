@@ -1,0 +1,13 @@
+/* SOURCE: React Bits
+ * COMPONENT: FloatingLines
+ * ORIGIN: https://reactbits.dev/backgrounds/floating-lines
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.floating-lines-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}

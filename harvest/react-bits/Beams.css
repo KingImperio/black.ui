@@ -1,0 +1,12 @@
+/* SOURCE: React Bits
+ * COMPONENT: Beams
+ * ORIGIN: https://reactbits.dev/backgrounds/beams
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.beams-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}

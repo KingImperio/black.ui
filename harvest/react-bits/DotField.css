@@ -1,0 +1,12 @@
+/* SOURCE: React Bits
+ * COMPONENT: DotField
+ * ORIGIN: https://reactbits.dev/backgrounds/dot-field
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.dot-field-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}

@@ -1,0 +1,20 @@
+/* SOURCE: React Bits
+ * COMPONENT: ScrollReveal
+ * ORIGIN: https://reactbits.dev/text-animations/scroll-reveal
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.scroll-reveal {
+  margin: 20px 0;
+}
+
+.scroll-reveal-text {
+  font-size: clamp(1.6rem, 4vw, 3rem);
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.word {
+  display: inline-block;
+}

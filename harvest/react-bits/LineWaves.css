@@ -1,0 +1,11 @@
+/* SOURCE: React Bits
+ * COMPONENT: LineWaves
+ * ORIGIN: https://reactbits.dev/backgrounds/line-waves
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.line-waves-container {
+  width: 100%;
+  height: 100%;
+}

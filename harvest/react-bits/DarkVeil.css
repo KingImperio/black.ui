@@ -1,0 +1,12 @@
+/* SOURCE: React Bits
+ * COMPONENT: DarkVeil
+ * ORIGIN: https://reactbits.dev/backgrounds/dark-veil
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.darkveil-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}

@@ -1,0 +1,12 @@
+/* SOURCE: React Bits
+ * COMPONENT: Threads
+ * ORIGIN: https://reactbits.dev/backgrounds/threads
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.threads-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}

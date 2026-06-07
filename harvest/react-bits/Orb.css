@@ -1,0 +1,13 @@
+/* SOURCE: React Bits
+ * COMPONENT: Orb
+ * ORIGIN: https://reactbits.dev/backgrounds/orb
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.orb-container {
+  position: relative;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+}

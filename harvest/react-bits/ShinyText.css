@@ -1,0 +1,10 @@
+/* SOURCE: React Bits
+ * COMPONENT: ShinyText
+ * ORIGIN: https://reactbits.dev/text-animations/shiny-text
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.shiny-text {
+  display: inline-block;
+}

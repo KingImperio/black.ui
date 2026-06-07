@@ -1,0 +1,13 @@
+/* SOURCE: React Bits
+ * COMPONENT: Lightfall
+ * ORIGIN: https://reactbits.dev/backgrounds/lightfall
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.lightfall-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}

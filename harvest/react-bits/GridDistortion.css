@@ -1,0 +1,12 @@
+/* SOURCE: React Bits
+ * COMPONENT: GridDistortion
+ * ORIGIN: https://reactbits.dev/backgrounds/grid-distortion
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.distortion-container {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}

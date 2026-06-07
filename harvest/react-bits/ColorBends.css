@@ -1,0 +1,13 @@
+/* SOURCE: React Bits
+ * COMPONENT: ColorBends
+ * ORIGIN: https://reactbits.dev/backgrounds/color-bends
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.color-bends-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}

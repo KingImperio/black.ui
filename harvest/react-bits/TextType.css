@@ -1,0 +1,21 @@
+/* SOURCE: React Bits
+ * COMPONENT: TextType
+ * ORIGIN: https://reactbits.dev/text-animations/text-type
+ * LICENSE: MIT
+ * STATUS: raw harvest — not yet adapted to black.ui system
+ */
+
+.text-type {
+  display: inline-block;
+  white-space: pre-wrap;
+}
+
+.text-type__cursor {
+  margin-left: 0.25rem;
+  display: inline-block;
+  opacity: 1;
+}
+
+.text-type__cursor--hidden {
+  display: none;
+}
